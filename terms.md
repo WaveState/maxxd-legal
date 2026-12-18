@@ -1,4 +1,4 @@
-**Effective Date:** [DATE OF PUBLICATION]  
+**Effective Date:** December 18, 2026  
 **Company:** Wave State, LLC ("Wave State", "we", "us", or "our")  
 **Address:** 2033 San Elijo Ave #1011, Cardiff, CA 92007, USA  
 **Contact:** support@wavestate.co

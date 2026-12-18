@@ -1,4 +1,4 @@
-**Effective Date:** [DATE OF PUBLICATION]  
+**Effective Date:** December 18, 2026  
 **Company:** Wave State, LLC ("Wave State", "we", "us", or "our")  
 **Address:** 2033 San Elijo Ave #1011, Cardiff, CA 92007, USA  
 **Contact:** support@wavestate.co
@@ -200,7 +200,7 @@ Authorized Wave State personnel may review the information in an individual acco
 
 Access is limited to the people who need it for these purposes. Where we can, we work from a pseudonymous account identifier rather than your name or phone number. We do not use this review for advertising.
 
-We may use AI tools from our service providers to help carry out this review (see Section 5.2). These providers process the information on our behalf.
+We may use AI tools from our service providers to help carry out this review (see Section 5.2). These providers process the information in order to provide their services to us.
 
 ### 3.9 Feedback, Beta, and Early-Access Programs
 
@@ -235,7 +235,6 @@ We use third-party vendors to help operate and improve the App, including:
 
 - Cloud hosting and storage for secure data infrastructure (Google Cloud), including the scan photos stored with your meal logs
 - Analytics — We use PostHog, a product analytics platform, to understand how users interact with the App. Your activity is tracked using a pseudonymous account identifier. PostHog also receives your phone number (as a searchable property for internal lookup), onboarding responses (such as fitness goals, experience level, dietary style, and date of birth), usage data (such as meal logging details, workout engagement, and feature interactions), and feedback you submit in the App. If you connect Apple Health, PostHog also receives the general categories described in Section 2.4, but never your heart rate, HRV, resting heart rate, or sleep values. PostHog processes this data on our behalf under a Data Processing Agreement. For more information, see PostHog's privacy policy at https://posthog.com/privacy.
-- AI service providers, described in Section 5.2
 - Push notifications — We use OneSignal to send push notifications. OneSignal receives a pseudonymous account identifier, your device's push token and language, and basic information we use to choose which notifications to send (for example, whether you have scanned a meal).
 - Crash reporting and diagnostics
 - Payment processing (via app stores) and subscription management — We use RevenueCat to manage subscriptions. RevenueCat receives a pseudonymous account identifier, your purchase and subscription history, your device's IP address, and the advertising measurement information described below.
@@ -253,7 +252,7 @@ We use outside AI providers to run some features of the App and to help us opera
 - **Anthropic** provides AI tools that Wave State personnel use internally for support, troubleshooting, quality review, and analysis, as described in Section 3.8. When we use these tools for those purposes, they may process information from your account.
 - **Google (Gemini)** creates illustrations of food ingredients from the ingredient's name. It receives no information about you.
 
-These providers process the data on our behalf to provide their services to us, and may keep it for a limited period under their own data retention policies, for example to detect abuse. They are not permitted to use it to train their own AI models.
+These providers process the data in order to provide their services to us, under their own terms and privacy policies, and may keep it for a limited period, for example to detect abuse.
 
 When we use data to improve our own systems:
 
