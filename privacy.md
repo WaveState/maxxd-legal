@@ -1,4 +1,4 @@
-**Effective Date:** November 14, 2026  
+**Effective Date:** December 18, 2026  
 **Company:** Wave State, LLC ("Wave State", "we", "us", or "our")  
 **Address:** 2033 San Elijo Ave #1011, Cardiff, CA 92007, USA  
 **Contact:** support@wavestate.co
@@ -7,7 +7,7 @@ This Privacy Policy explains how we collect, use, disclose, and protect informat
 
 By using the App, you agree to the practices described in this Privacy Policy. If you do not agree, please do not use the App.
 
-> Note: This Policy includes principles from applicable privacy laws (including the California Consumer Privacy Act (CCPA/CPRA) and the EU/UK General Data Protection Regulation (GDPR)). You should have a qualified attorney review for specific compliance needs.
+This Policy is written with applicable privacy laws in mind, including the California Consumer Privacy Act (CCPA/CPRA) and the EU/UK General Data Protection Regulation (GDPR).
 
 ---
 
@@ -29,7 +29,7 @@ We collect the following categories of information:
 
 ### 2.1 Account and Profile Information
 
-- Name, email address, and password
+- Your name, and your email address if you sign in with Apple. Maxxd does not use passwords: you sign in with a one-time code sent to your phone or with Sign in with Apple.
 - Mobile phone number (required for account creation and identity verification; also stored as a searchable property in our analytics platform for internal account lookup and support purposes)
 - Optional profile details such as gender, date of birth, height, weight, fitness goals, and preferences
 
@@ -38,6 +38,7 @@ We collect the following categories of information:
 - Workout history, sets, reps, weights, exercise performance
 - Nutrition data including foods logged, calories, macronutrients, and notes
 - Progress metrics such as weight changes, body measurements, and optional progress photos
+- Your answers to check-in questions about your training, schedule, and food preferences, typed or spoken (see Section 2.3 for how spoken answers become text)
 
 Some of this data may qualify as "sensitive personal information" under applicable laws.
 
@@ -48,15 +49,21 @@ When you use our AI scanning features, we collect:
 - Photos captured using your device camera
 - Photos you choose to upload from your device
 - Metadata associated with images (where available)
+- Any description of the meal that you type or say
 
-These images are used to:
+These are used to:
 
 - Detect and identify food items
 - Estimate calories and nutritional content
-- Improve our AI models and recognition systems
+- Check and improve the accuracy of our scanning feature (see Section 3.8)
 
-**Image Processing:**
-Photos may be processed on our secure servers. When we use them to improve recognition systems, we **de-identify or pseudonymize** the images whenever feasible.
+**Where your scan photos go:**
+
+- **Our AI service provider.** The App sends a reduced-size copy of your photo, with any description you typed or said, to our servers. Our servers send the photo and description to OpenAI, our AI service provider, which analyzes them and returns the estimate. We do not send your name, phone number, or account identifier to OpenAI with the photo. See Section 5.2.
+- **While you review the estimate.** Our servers keep the photo for no more than 2 minutes, so that it can be saved if you log the meal. If you do not log the meal, we do not keep the photo. The estimate itself, without the photo, is kept for up to 15 minutes so you can edit it.
+- **When you log the meal.** If you log the meal while we still have the photo, we store a smaller copy of it (512 by 512 pixels) with your meal log, with our cloud storage provider, so you can see it in your food history. How long we keep it is described in Section 6.
+
+When you use your voice in the App, for example to describe a meal or to answer a check-in question, your device's speech recognition, provided by Apple, turns what you say into text. Apple may process the audio on your device or on its own servers, under Apple's privacy policy. We receive the text, not the recording.
 
 You can revoke camera or photo access at any time through your device settings.
 
@@ -103,7 +110,7 @@ You can enable or revoke permissions at any time via your device settings.
 
 We may automatically collect:
 
-- Device identifiers (device ID, OS version, app version)
+- Device identifiers (device ID, OS version, app version) and, if you allow tracking when iOS asks, your device's advertising identifier
 - IP address and approximate location (derived from IP)
 - Log data including feature interactions, usage times, crash reports, and diagnostics
 
@@ -182,6 +189,25 @@ You can opt out of promotional messages at any time by replying **STOP** to any 
 
 Carriers are not liable for delayed or undelivered messages. Compatible carriers include but are not limited to major US carriers. Check with your carrier for details on your text messaging plan.
 
+### 3.8 Support, Quality Review, and Troubleshooting
+
+Authorized Wave State personnel may review the information in an individual account, such as meal logs, scan photos and the estimates they produced, workout history, and activity in the App, in order to:
+
+- Respond to your feedback and support requests
+- Investigate and fix errors, such as an inaccurate calorie estimate
+- Check the quality and accuracy of our AI features
+- Understand how the App is used, so we can improve it
+
+Access is limited to the people who need it for these purposes. Where we can, we work from a pseudonymous account identifier rather than your name or phone number. We do not use this review for advertising.
+
+We may use AI tools from our service providers to help carry out this review (see Section 5.2). These providers process the information in order to provide their services to us.
+
+### 3.9 Feedback, Beta, and Early-Access Programs
+
+If you send us feedback, in the App or by email, we keep it and use it to improve the App. Feedback you submit in the App, including any note you write, is stored in our analytics platform (PostHog).
+
+From time to time we invite users to take part in feedback, beta, or early-access programs, including programs that give complimentary access to paid features in exchange for feedback. If you take part, we review your account data, your use of the App, and your feedback in more detail than we do for other users, as described in Section 3.8, to evaluate and improve the App, and we may contact you about your experience. Taking part is voluntary, and you can stop at any time by telling us at support@wavestate.co.
+
 ---
 
 ## 4. Legal Bases for Processing (EEA/UK Users)
@@ -189,8 +215,8 @@ Carriers are not liable for delayed or undelivered messages. Compatible carriers
 If you are located in the EEA or UK, we process your personal data under one or more of the following legal bases:
 
 - Contract: To provide and maintain the Service, including creating your account, delivering workouts and nutrition plans, and processing your data to operate core features.
-- Consent: For processing health-related data (including nutrition logs and fitness metrics shared with analytics providers), image scanning, HealthKit integration, and certain communications. You may withdraw consent at any time, though this may limit functionality.
-- Legitimate Interests: To improve and secure the App, analyze usage patterns, and optimize the user experience — provided these interests are not overridden by your rights. This includes using a pseudonymous account identifier for product analytics and storing your phone number as a searchable property for internal support. We have conducted a balancing assessment for this use.
+- Consent: For processing health-related data (including nutrition logs and fitness metrics shared with analytics providers), image scanning, HealthKit integration, certain communications, and advertising measurement that uses your device's advertising identifier (only if you allow tracking when iOS asks). You may withdraw consent at any time, though this may limit functionality.
+- Legitimate Interests: To improve and secure the App, analyze usage patterns, and optimize the user experience — provided these interests are not overridden by your rights. This includes using a pseudonymous account identifier for product analytics and storing your phone number as a searchable property for internal support. We have conducted a balancing assessment for this use. Legitimate interests also cover reviewing individual accounts to respond to feedback and support requests, fix errors, check and improve the accuracy of our AI features, and understand how the App is used, as described in Sections 3.8 and 3.9.
 - Legal Obligation: To comply with applicable laws.
 
 GDPR Controller Statement. For users in the EEA and UK, Wave State, LLC is the data controller for your personal data. PostHog, Inc. acts as a data processor on our behalf for analytics data, under a Data Processing Agreement that includes Standard Contractual Clauses for international transfers.
@@ -207,18 +233,28 @@ We may share information as follows:
 
 We use third-party vendors to help operate and improve the App, including:
 
-- Cloud hosting and storage for secure data infrastructure
-- Analytics — We use PostHog, a product analytics platform, to understand how users interact with the App. Your activity is tracked using a pseudonymous account identifier. PostHog also receives your phone number (as a searchable property for internal lookup), onboarding responses (such as fitness goals, experience level, dietary style, and date of birth), and usage data (such as meal logging details, workout engagement, and feature interactions). If you connect Apple Health, PostHog also receives the general categories described in Section 2.4, but never your heart rate, HRV, resting heart rate, or sleep values. PostHog processes this data on our behalf under a Data Processing Agreement. For more information, see PostHog's privacy policy at https://posthog.com/privacy.
+- Cloud hosting and storage for secure data infrastructure (Google Cloud), including the scan photos stored with your meal logs
+- Analytics — We use PostHog, a product analytics platform, to understand how users interact with the App. Your activity is tracked using a pseudonymous account identifier. PostHog also receives your phone number (as a searchable property for internal lookup), onboarding responses (such as fitness goals, experience level, dietary style, and date of birth), usage data (such as meal logging details, workout engagement, and feature interactions), and feedback you submit in the App. If you connect Apple Health, PostHog also receives the general categories described in Section 2.4, but never your heart rate, HRV, resting heart rate, or sleep values. PostHog processes this data on our behalf under a Data Processing Agreement. For more information, see PostHog's privacy policy at https://posthog.com/privacy.
+- Push notifications — We use OneSignal to send push notifications. OneSignal receives a pseudonymous account identifier, your device's push token and language, and basic information we use to choose which notifications to send (for example, whether you have scanned a meal).
 - Crash reporting and diagnostics
-- Payment processing (via app stores)
+- Payment processing (via app stores) and subscription management — We use RevenueCat to manage subscriptions. RevenueCat receives a pseudonymous account identifier, your purchase and subscription history, your device's IP address, and the advertising measurement information described below.
+- Advertising measurement — We use AppsFlyer to learn which of our ads led people to install Maxxd, and whether they then signed up or subscribed. AppsFlyer receives a pseudonymous account identifier, information about your device, and events such as completing sign-up, signing back in, viewing the subscription screen, starting a purchase, and purchases, renewals, and cancellations, including their price. If you allow tracking when iOS asks, it also receives your device's advertising identifier. See Section 8.1.
 - Email delivery and communication
 - SMS delivery (for verification codes and promotional messages)
 
 These providers are contractually required to protect your information and may only use it as we instruct.
 
-### 5.2 AI and Model Infrastructure Partners
+### 5.2 AI Service Providers
 
-When using external infrastructure for model training:
+We use outside AI providers to run some features of the App and to help us operate it:
+
+- **OpenAI** analyzes the meal photos and descriptions you submit and returns calorie and nutrient estimates (see Section 2.3). It also helps create your workout and nutrition plans from your profile and plan answers (such as your goal, experience level, available equipment, training days, height, weight, dietary preferences, and allergies), and, if you answer check-in questions, reads your answers so we can update your plan preferences. We do not send your name, phone number, or account identifier to OpenAI with these requests.
+- **Anthropic** provides AI tools that Wave State personnel use internally for support, troubleshooting, quality review, and analysis, as described in Section 3.8. When we use these tools for those purposes, they may process information from your account.
+- **Google (Gemini)** creates illustrations of food ingredients from the ingredient's name. It receives no information about you.
+
+These providers process the data in order to provide their services to us, under their own terms and privacy policies, and may keep it for a limited period, for example to detect abuse.
+
+When we use data to improve our own systems:
 
 - We de-identify or pseudonymize data whenever feasible
 - Partners are required to protect data through contractual safeguards
@@ -253,6 +289,8 @@ We retain your information for as long as reasonably necessary to:
 Analytics data. Usage events and associated identifiers stored in our analytics platform (PostHog) are retained for up to 24 months from the date of collection. After this period, events are deleted or anonymized. If you request account deletion, we will also delete your identifiable analytics data from PostHog within 30 days of processing your request.
 
 Apple Health data. The daily recovery summaries, workout heart rate summaries, summaries of workouts recorded outside Maxxd, and cardio fitness readings described in Section 2.4 are kept while your account is active and are deleted when your account is deleted.
+
+Scan photos. A photo you scan but do not log is kept on our servers for no more than 2 minutes. When you log a scanned meal, we keep a 512 by 512 pixel copy of the photo with that meal log. Removing a meal from your log hides it in the App but does not delete the stored photo, and deleting your account in the App does not currently delete your meal logs or their photos. To have them deleted, request full account deletion as described in Section 7.2.
 
 Some data may remain in encrypted backups for a limited time after deletion.
 
@@ -289,9 +327,10 @@ You may have the right to:
 - Request access or deletion
 - Request correction of inaccurate information
 - Limit the use of sensitive personal information
+- Opt out of the "sharing" of personal information for cross-context behavioral advertising
 - Not be discriminated against for exercising your rights
 
-We do not "sell" or "share" personal information for cross-context behavioral advertising.
+We do not sell personal information for money. We use AppsFlyer to measure which of our ads lead to installs, sign-ups, and purchases (see Section 5.1). If you allow tracking when iOS asks, AppsFlyer receives your device's advertising identifier, and events such as a completed sign-up or a purchase may be reported to the advertising platform that showed you our ad (for example, Meta or TikTok) so that it can measure and improve our ads. Under California law, this may be considered "sharing" personal information for cross-context behavioral advertising. You can stop your device's advertising identifier from being shared at any time by turning off tracking for Maxxd in Settings > Privacy & Security > Tracking.
 
 Submit requests to support@wavestate.co.
 
