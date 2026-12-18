@@ -1,4 +1,4 @@
-**Effective Date:** November 24, 2026  
+**Effective Date:** [DATE OF PUBLICATION]  
 **Company:** Wave State, LLC ("Wave State", "we", "us", or "our")  
 **Address:** 2033 San Elijo Ave #1011, Cardiff, CA 92007, USA  
 **Contact:** support@wavestate.co
@@ -148,6 +148,8 @@ You represent and warrant that:
 - Your User Content does not violate applicable law or infringe any third-party rights
 
 We may (but are not obligated to) remove or restrict User Content that we believe violates these Terms or the law.
+
+Authorized Wave State personnel may access your User Content, including your photos and logs, to provide support, investigate and fix problems, and check and improve the accuracy of the App, as described in our [Privacy Policy](privacy.md).
 
 ---
 
@@ -329,7 +331,26 @@ Some users (for example certain EEA/UK consumers) may have non-waivable rights u
 
 ---
 
-## 22. Changes to the App or Terms
+## 22. Feedback
+
+If you send us feedback, ideas, or suggestions about the App ("Feedback"), whether in the App, by email, or through a feedback or early-access program, we may use, share, and build on that Feedback for any purpose, without restriction and without any payment or other compensation to you. Feedback is not confidential, and we are not required to use it. Personal information in your Feedback is handled as described in our [Privacy Policy](privacy.md).
+
+---
+
+## 23. Beta, Early-Access, and Complimentary Access
+
+We may invite some users to try features before they are generally available ("Beta Features"), or to use paid features without charge, for example in exchange for feedback ("Complimentary Access"). Both are offered at our discretion.
+
+- We may change, suspend, or end any Beta Feature or Complimentary Access at any time, with or without notice.
+- Complimentary Access has no cash value and cannot be transferred, sold, or exchanged for money or credit. When it ends, continued access to paid features requires a paid subscription under Section 12.
+- Beta Features are pre-release, may contain errors, and are provided "as is" and "as available", as described in Section 17. They may change or never become part of the App.
+- If you take part, you agree that we may review your use of the App and your account data as described in our [Privacy Policy](privacy.md), and that we may contact you to ask for feedback.
+- Feedback you give us is covered by Section 22.
+- These Terms continue to apply to your use of Beta Features and Complimentary Access.
+
+---
+
+## 24. Changes to the App or Terms
 
 - We may modify the App or these Terms at any time.
 - If we make material changes, we will provide notice (for example, by updating the Effective Date, sending an in-app notice, or via email, where appropriate).
@@ -337,7 +358,7 @@ Some users (for example certain EEA/UK consumers) may have non-waivable rights u
 
 ---
 
-## 23. Contact Information
+## 25. Contact Information
 
 If you have questions about these Terms, you may contact us at:
 
