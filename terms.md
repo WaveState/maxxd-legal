@@ -1,7 +1,7 @@
 **Effective Date:** December 18, 2026  
 **Company:** Wave State, LLC ("Wave State", "we", "us", or "our")  
 **Address:** 2033 San Elijo Ave #1011, Cardiff, CA 92007, USA  
-**Contact:** support@wavestate.co
+**Contact:** support@maxxd.io
 
 **Important: These Terms include a binding arbitration agreement and class action waiver in Section 21, to the fullest extent permitted by law. If you do not agree with these Terms, do not use Maxxd.**
 
@@ -204,7 +204,7 @@ Message and data rates may apply depending on your mobile carrier and plan. Wave
 
 ### 13.5 Help
 
-For help with our SMS program, reply **HELP** to any message or contact us at support@wavestate.co.
+For help with our SMS program, reply **HELP** to any message or contact us at support@maxxd.io.
 
 ### 13.6 Supported Carriers
 
@@ -366,4 +366,4 @@ If you have questions about these Terms, you may contact us at:
 2033 San Elijo Ave #1011  
 Cardiff, CA 92007  
 USA  
-Email: support@wavestate.co
+Email: support@maxxd.io

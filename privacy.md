@@ -1,7 +1,7 @@
 **Effective Date:** December 18, 2026  
 **Company:** Wave State, LLC ("Wave State", "we", "us", or "our")  
 **Address:** 2033 San Elijo Ave #1011, Cardiff, CA 92007, USA  
-**Contact:** support@wavestate.co
+**Contact:** support@maxxd.io
 
 This Privacy Policy explains how we collect, use, disclose, and protect information about users of the Maxxd mobile application (the "App" or "Service").
 
@@ -183,7 +183,7 @@ When you provide your mobile phone number during account creation, we may use it
 
 By providing your phone number and creating an account, you consent to receiving these text messages. Message and data rates may apply. Message frequency varies but will not exceed 4 promotional messages per month. Verification messages are sent only when triggered by an account action.
 
-You can opt out of promotional messages at any time by replying **STOP** to any message. Opting out of promotional messages will not affect verification or security messages. For help, reply **HELP** or contact support@wavestate.co.
+You can opt out of promotional messages at any time by replying **STOP** to any message. Opting out of promotional messages will not affect verification or security messages. For help, reply **HELP** or contact support@maxxd.io.
 
 **We do not sell, rent, or share your mobile phone number or SMS consent with third parties or affiliates for their own marketing or promotional purposes.**
 
@@ -206,7 +206,7 @@ We may use AI tools from our service providers to help carry out this review (se
 
 If you send us feedback, in the App or by email, we keep it and use it to improve the App. Feedback you submit in the App, including any note you write, is stored in our analytics platform (PostHog).
 
-From time to time we invite users to take part in feedback, beta, or early-access programs, including programs that give complimentary access to paid features in exchange for feedback. If you take part, we review your account data, your use of the App, and your feedback in more detail than we do for other users, as described in Section 3.8, to evaluate and improve the App, and we may contact you about your experience. Taking part is voluntary, and you can stop at any time by telling us at support@wavestate.co.
+From time to time we invite users to take part in feedback, beta, or early-access programs, including programs that give complimentary access to paid features in exchange for feedback. If you take part, we review your account data, your use of the App, and your feedback in more detail than we do for other users, as described in Section 3.8, to evaluate and improve the App, and we may contact you about your experience. Taking part is voluntary, and you can stop at any time by telling us at support@maxxd.io.
 
 ---
 
@@ -309,7 +309,7 @@ Some data may remain in encrypted backups for a limited time after deletion.
 
 - You may update or delete certain account information within the App.
 - You can delete your account in the App at any time. Section 6 describes what is erased and what is kept.
-- To have your analytics history or the remaining record deleted as well, contact support@wavestate.co. Some data may persist in encrypted backups for a limited period.
+- To have your analytics history or the remaining record deleted as well, contact support@maxxd.io. Some data may persist in encrypted backups for a limited period.
 
 ### 7.3 Marketing Communications
 
@@ -335,7 +335,7 @@ You may have the right to:
 
 We do not sell personal information for money. We use AppsFlyer to measure which of our ads lead to installs, sign-ups, and purchases (see Section 5.1). If you allow tracking when iOS asks, AppsFlyer receives your device's advertising identifier, and events such as a completed sign-up or a purchase may be reported to the advertising platform that showed you our ad (for example, Meta or TikTok) so that it can measure and improve our ads. Under California law, this may be considered "sharing" personal information for cross-context behavioral advertising. You can stop your device's advertising identifier from being shared at any time by turning off tracking for Maxxd in Settings > Privacy & Security > Tracking.
 
-Submit requests to support@wavestate.co.
+Submit requests to support@maxxd.io.
 
 ### 8.2 EEA and UK Residents (GDPR)
 
@@ -359,7 +359,7 @@ We will honor privacy rights provided under your local laws where required.
 
 - The App is not intended for children under 13.
 - We do not knowingly collect personal information from children under 13.
-- If you believe we collected data from a child under 13, contact support@wavestate.co.
+- If you believe we collected data from a child under 13, contact support@maxxd.io.
 
 ---
 
@@ -410,4 +410,4 @@ If you have questions or concerns about this Privacy Policy or our privacy pract
 2033 San Elijo Ave #1011  
 Cardiff, CA 92007  
 USA  
-Email: support@wavestate.co
+Email: support@maxxd.io
