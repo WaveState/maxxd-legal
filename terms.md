@@ -41,7 +41,8 @@ Features may change over time, and we may introduce new features, modify existin
 
 You may use the App only if:
 
-- You are at least 18 years old (or the age of majority in your jurisdiction), and
+- You are at least 13 years old,
+- If you are under 18 (or the age of majority where you live), your parent or legal guardian has read these Terms, agrees to them on your behalf, and has given you permission to use the App, and
 - You are not barred from using the App under applicable law
 
 The App is not directed to children under 13, and we do not knowingly permit children under 13 to use the App.
@@ -78,6 +79,8 @@ We reserve all rights not expressly granted to you in these Terms.
 ## 6. AI-Based Food Scanning and Calorie Estimates
 
 Maxxd uses AI and computer vision models to analyze images you capture with your camera or upload from your device to estimate the nutritional content of food ("AI Scanning Features").
+
+**Third-party AI providers.** To provide the App's AI features, including food scanning, plan creation and check-ins, we send the photos, descriptions and other information you submit to third-party large language model providers. They process it on our behalf and return the results. We do not send your name, phone number or account identifier with these requests. By using these features, you consent to this processing. Our Privacy Policy describes what is sent and how it is handled.
 
 By using these features, you acknowledge and agree that:
 
