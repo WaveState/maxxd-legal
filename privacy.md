@@ -286,11 +286,13 @@ We retain your information for as long as reasonably necessary to:
 - Resolve disputes
 - Enforce our agreements
 
-Analytics data. Usage events and associated identifiers stored in our analytics platform (PostHog) are retained for up to 24 months from the date of collection. After this period, events are deleted or anonymized. If you request account deletion, we will also delete your identifiable analytics data from PostHog within 30 days of processing your request.
+Analytics data. Usage events and associated identifiers stored in our analytics platform (PostHog) are retained for up to 24 months from the date of collection. After this period, events are deleted or anonymized. If you ask us by email, we will delete your identifiable analytics data from PostHog within 30 days.
 
 Apple Health data. The daily recovery summaries, workout heart rate summaries, summaries of workouts recorded outside Maxxd, and cardio fitness readings described in Section 2.4 are kept while your account is active and are deleted when your account is deleted.
 
-Scan photos. A photo you scan but do not log is kept on our servers for no more than 2 minutes. When you log a scanned meal, we keep a 512 by 512 pixel copy of the photo with that meal log. Removing a meal from your log hides it in the App but does not delete the stored photo, and deleting your account in the App does not currently delete your meal logs or their photos. To have them deleted, request full account deletion as described in Section 7.2.
+Scan photos. A photo you scan but do not log is kept on our servers for no more than 2 minutes. When you log a scanned meal, we keep a 512 by 512 pixel copy of the photo with that meal log. When you remove a meal from your log, or delete your account in the App, we delete its stored photos. Deleted photos remain recoverable in our storage provider for up to 7 days and are then permanently removed.
+
+Deleted accounts. When you delete your account in the App, we erase your phone number, email address, name and Sign in with Apple link from your account record, reduce your date of birth to the year, and erase text you typed as workout feedback or meal names. We delete your scan photos, Apple Health data, check-in data and the push notification data held on our servers. We keep the rest of the record, such as logged meals, workouts and weights, without those details, to understand how the App is used and to improve it. You can sign up again with the same phone number or Apple ID and will get a new, empty account.
 
 Some data may remain in encrypted backups for a limited time after deletion.
 
@@ -306,7 +308,8 @@ Some data may remain in encrypted backups for a limited time after deletion.
 ### 7.2 Account and Profile Information
 
 - You may update or delete certain account information within the App.
-- For full account deletion requests, contact support@wavestate.co. Upon processing your request, we will delete your account data from our servers and remove your identifiable data from our analytics platform (PostHog), including your phone number and any associated event history. Some data may persist in encrypted backups for a limited period.
+- You can delete your account in the App at any time. Section 6 describes what is erased and what is kept.
+- To have your analytics history or the remaining record deleted as well, contact support@wavestate.co. Some data may persist in encrypted backups for a limited period.
 
 ### 7.3 Marketing Communications
 
