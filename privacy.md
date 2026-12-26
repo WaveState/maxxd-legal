@@ -1,4 +1,4 @@
-**Effective Date:** December 18, 2026  
+**Effective Date:** December 26, 2026  
 **Company:** Wave State, LLC ("Wave State", "we", "us", or "our")  
 **Address:** 2033 San Elijo Ave #1011, Cardiff, CA 92007, USA  
 **Contact:** support@maxxd.io
@@ -31,7 +31,8 @@ We collect the following categories of information:
 
 - Your name, and your email address if you sign in with Apple. Maxxd does not use passwords: you sign in with a one-time code sent to your phone or with Sign in with Apple.
 - Mobile phone number (required for account creation and identity verification; also stored as a searchable property in our analytics platform for internal account lookup and support purposes)
-- Optional profile details such as gender, date of birth, height, weight, fitness goals, and preferences
+- Your date of birth, which we ask for during onboarding. We use it to check that you are old enough to use the App and to create nutrition and exercise plans that are appropriate for your age (see Section 3.3)
+- Optional profile details such as gender, height, weight, fitness goals, and preferences
 
 ### 2.2 Health, Fitness, and Usage Data
 
@@ -154,6 +155,7 @@ If you contact us, we collect:
 
 - Generate tailored workout recommendations
 - Adjust training volume, difficulty, or nutrition targets
+- Use your age to create appropriate nutrition and exercise plans. For example, if you are under 18, the plans we create are designed without a weight-loss calorie target and with gentler workouts. If you are an older adult, your workouts may include a longer warm-up and leave out jumping exercises
 - Provide suggestions and insights based on your goals and behaviors
 
 ### 3.4 To Communicate With You
@@ -234,7 +236,7 @@ We may share information as follows:
 We use third-party vendors to help operate and improve the App, including:
 
 - Cloud hosting and storage for secure data infrastructure (Google Cloud), including the scan photos stored with your meal logs
-- Analytics — We use PostHog, a product analytics platform, to understand how users interact with the App. Your activity is tracked using a pseudonymous account identifier. PostHog also receives your phone number (as a searchable property for internal lookup), onboarding responses (such as fitness goals, experience level, dietary style, and date of birth), usage data (such as meal logging details, workout engagement, and feature interactions), and feedback you submit in the App. If you connect Apple Health, PostHog also receives the general categories described in Section 2.4, but never your heart rate, HRV, resting heart rate, or sleep values. PostHog processes this data on our behalf under a Data Processing Agreement. For more information, see PostHog's privacy policy at https://posthog.com/privacy.
+- Analytics — We use PostHog, a product analytics platform, to understand how users interact with the App. Your activity is tracked using a pseudonymous account identifier. PostHog also receives your phone number (as a searchable property for internal lookup), onboarding responses (such as fitness goals, experience level, dietary style, and date of birth), usage data (such as meal logging details, workout engagement, and feature interactions), and feedback you submit in the App. Our third-party analytics provider also receives your age, or an age group, with some of this activity, such as when you complete onboarding, view the subscription screen, make a purchase, or get a new plan, including whether we applied our under-18 plan rules. If you connect Apple Health, PostHog also receives the general categories described in Section 2.4, but never your heart rate, HRV, resting heart rate, or sleep values. PostHog processes this data on our behalf under a Data Processing Agreement. For more information, see PostHog's privacy policy at https://posthog.com/privacy.
 - Push notifications — We use OneSignal to send push notifications. OneSignal receives a pseudonymous account identifier, your device's push token and language, and basic information we use to choose which notifications to send (for example, whether you have scanned a meal).
 - Crash reporting and diagnostics
 - Payment processing (via app stores) and subscription management — We use RevenueCat to manage subscriptions. RevenueCat receives a pseudonymous account identifier, your purchase and subscription history, your device's IP address, and the advertising measurement information described below.
@@ -253,6 +255,8 @@ We use outside AI providers to run some features of the App and to help us opera
 - **Google (Gemini)** creates illustrations of food ingredients from the ingredient's name. It receives no information about you.
 
 These providers process the data in order to provide their services to us, under their own terms and privacy policies, and may keep it for a limited period, for example to detect abuse.
+
+If you are under 18, we tell the third-party artificial intelligence company that helps create your nutrition plan that you are under 18, so that the plan does not include a weight-loss calorie target. We do not send the date of birth or exact age in your profile to that company.
 
 When we use data to improve our own systems:
 
