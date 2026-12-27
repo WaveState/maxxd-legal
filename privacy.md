@@ -1,4 +1,4 @@
-**Effective Date:** December 26, 2026  
+**Effective Date:** December 27, 2026  
 **Company:** Wave State, LLC ("Wave State", "we", "us", or "our")  
 **Address:** 2033 San Elijo Ave #1011, Cardiff, CA 92007, USA  
 **Contact:** support@maxxd.io
@@ -33,6 +33,8 @@ We collect the following categories of information:
 - Mobile phone number (required for account creation and identity verification; also stored as a searchable property in our analytics platform for internal account lookup and support purposes)
 - Your date of birth, which we ask for during onboarding. We use it to check that you are old enough to use the App and to create nutrition and exercise plans that are appropriate for your age (see Section 3.3)
 - Optional profile details such as gender, height, weight, fitness goals, and preferences
+
+**Age range from Apple.** Where the law requires it, the App receives your age range from Apple when you open the App. This is a range, such as 13 to 15 or 18 and over, and never your date of birth. We use it to apply our age rules.
 
 ### 2.2 Health, Fitness, and Usage Data
 
